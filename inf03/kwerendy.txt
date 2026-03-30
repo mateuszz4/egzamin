@@ -1,0 +1,4 @@
+select count(id) from klienci;
+select nazwisko, imie, zamowienia.id, pojemnosc, data_odbioru from klienci join zamowienia on klienci.id = id_klienta order by data_odbioru;
+SELECT nazwisko, imie, zamowienia.id, kod_koloru, pojemnosc, data_odbioru from klienci join zamowienia on klienci.id = id_klienta where data_odbioru >= '2021-11-05' and data_odbioru <= '2021-11-07' order by data_odbioru;
+select imie, nazwisko from klienci where plec like 'k';
